@@ -1,5 +1,4 @@
 ---
-test-cases:
 - summary: |
     Поиск по точному названию товара
   status: pass
