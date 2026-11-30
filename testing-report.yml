@@ -1,7 +1,7 @@
 ---
 - summary: |
     Поиск по точному названию товара
-  status: fail
+  status: pass
   
 - summary: |
     Поиск с опечаткой товара
