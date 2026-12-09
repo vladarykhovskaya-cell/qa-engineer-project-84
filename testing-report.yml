@@ -3,6 +3,12 @@
     Поиск по точному названию товара
   status: pass
 - summary: |
+    Поиск по части названия
+  status: fail
+- summary: |
+    Применение нескольких фильтров одновременно (категория + In Stock)
+  status: fail
+- summary: |
     Поиск с опечаткой товара
   status: fail
 - summary: |
@@ -13,6 +19,12 @@
   status: pass
 - summary: |
     Добавление товара в корзину
+    status: pass
+- summary: |
+    Удаление товара из корзины
+  status: pass
+- summary: |
+    Изменение количества товара в корзине
   status: fail
 - summary: |
     Сохранность корзины при обрыве соединения
@@ -35,7 +47,9 @@
 - summary: |
     Адаптивность на мобильном устройстве
   status: fail
-
+- summary: |
+    Время загрузки страницы каталога
+  status: pass
 
 
 
